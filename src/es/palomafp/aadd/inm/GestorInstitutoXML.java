@@ -61,7 +61,9 @@ public class GestorInstitutoXML {
 				String nombre = instituto.getAttribute("nombre");
 				String tipo = instituto.getAttribute("tipo");
 
-				System.out.println("Instituto-  Nombre: " + nombre + ", Tipo: " + tipo);
+				String mensajeInstituto = String.format(
+						"Instituto (Nombre: %s - Tipo: %s)", nombre, tipo);
+				System.out.println(mensajeInstituto);
 			}
 		}
 	}
@@ -80,7 +82,9 @@ public class GestorInstitutoXML {
 				// Obtener texto nombre_corto
 				String nombreCorto = ciclo.getElementsByTagName("nombre_corto").item(0).getTextContent();
 
-				System.out.println("Ciclo - Código: " + codigo + ", Nombre Corto: " + nombreCorto);
+				String mensajeCiclo = String.format(
+						"Ciclo (Código: %s - Nombre corto: %s)", codigo, nombreCorto);
+				System.out.println(mensajeCiclo);
 			}
 		}
 	}
@@ -102,10 +106,13 @@ public class GestorInstitutoXML {
 					String referencia = modulo.getAttribute("ref");
 
 					// Obtener Número de horas
-					String numerohoras = modulo.getElementsByTagName("numerohoras").item(0).getTextContent();
+					String numeroHoras = modulo.getElementsByTagName("numerohoras").item(0).getTextContent();
 
-					System.out.println("Modelo: - Id: " + id + ", Referencia: " + referencia + ", Título: " + titulo
-							+ ", Número de horas: " + numerohoras);
+					String mensajeModulo = String.format(
+							"Modelo (Id: %s - Referencia: %s - Título: %s - Número de horas: %s)", id, referencia,
+							titulo, numeroHoras);
+					System.out.println(mensajeModulo);
+
 				}
 			}
 		}
