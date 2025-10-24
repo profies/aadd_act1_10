@@ -13,8 +13,7 @@ import org.w3c.dom.NodeList;
 
 /**
  *
- * GestorMapaMundi: Clase que procesa el fichero con información de países y
- * continentes
+ * GestorInstitutoXML: Clase que procesa un fichero XML de un instituto utilizando DOM (org.w3c.dom)
  * 
  * @author Isidoro Nevares Martín - IES Virgen de la Paloma
  * @date 26 sept 2025
